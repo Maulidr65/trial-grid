@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Control Panel Berita</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>📰 Control Panel Berita</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Dashboard</a></li>
+        <li><a href="add-news.html">Tambah Berita</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="dashboard">
+      <h2>Daftar Berita</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Judul</th>
+            <th>Tanggal</th>
+            <th>Penulis</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Polmind Gelar Kuliah Umum 2025</td>
+            <td>09-11-2025</td>
+            <td>Admin</td>
+            <td>
+              <a href="edit-news.html" class="btn-edit">Edit</a>
+              <a href="#" class="btn-delete">Hapus</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Control Panel Berita - Polmind</p>
+  </footer>
+
+  <script>
+    const btns = document.querySelectorAll('.btn-delete');
+    btns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        if (confirm("Yakin ingin menghapus berita ini?")) {
+            alert("Berita telah dihapus (simulasi).");
+        }
+        });
+    });
+    </script>
+
+</body>
+</html>
